@@ -10,6 +10,7 @@ A curated collection of production-ready Model Context Protocol (MCP) servers [p
 - **Standby mode** for instant responses
 - **Multi-transport** (http-streamable and SSE) support
 - **OAuth** for easy authentication
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 
 ## 📦 Available servers
